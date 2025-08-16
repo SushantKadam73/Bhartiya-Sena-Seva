@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 25%, 7.8431%);
+  --card: hsl(0, 0%, 98%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --primary: hsl(210, 25%, 7.8431%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(0, 0%, 96%);
+  --secondary-foreground: hsl(210, 25%, 7.8431%);
+  --muted: hsl(0, 0%, 94%);
+  --muted-foreground: hsl(0, 0%, 45%);
+  --accent: hsl(0, 0%, 96%);
+  --accent-foreground: hsl(210, 25%, 7.8431%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(0, 0%, 90%);
+  --input: hsl(0, 0%, 96%);
+  --ring: hsl(210, 25%, 7.8431%);
+  --saffron: hsl(20, 95%, 53%);
+  --navy: hsl(220, 75%, 27%);
+  --forest: hsl(142, 71%, 20%);
+  --font-lexend: 'Lexend', sans-serif;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: hsl(0, 0%, 5%);
+  --foreground: hsl(0, 0%, 95%);
+  --card: hsl(0, 0%, 8%);
+  --card-foreground: hsl(0, 0%, 95%);
+  --popover: hsl(0, 0%, 8%);
+  --popover-foreground: hsl(0, 0%, 95%);
+  --primary: hsl(0, 0%, 95%);
+  --primary-foreground: hsl(0, 0%, 5%);
+  --secondary: hsl(0, 0%, 15%);
+  --secondary-foreground: hsl(0, 0%, 95%);
+  --muted: hsl(0, 0%, 15%);
+  --muted-foreground: hsl(0, 0%, 60%);
+  --accent: hsl(0, 0%, 15%);
+  --accent-foreground: hsl(0, 0%, 95%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(0, 0%, 20%);
+  --input: hsl(0, 0%, 15%);
+  --ring: hsl(0, 0%, 95%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-lexend);
+  }
+}
+
+.text-saffron {
+  color: var(--saffron);
+}
+
+.text-navy {
+  color: var(--navy);
+}
+
+.text-forest {
+  color: var(--forest);
+}
+
+.bg-saffron {
+  background-color: var(--saffron);
+}
+
+.bg-navy {
+  background-color: var(--navy);
+}
+
+.bg-forest {
+  background-color: var(--forest);
+}
+
+.border-saffron {
+  border-color: var(--saffron);
+}
+
+.border-navy {
+  border-color: var(--navy);
+}
+
+.hover\:bg-saffron:hover {
+  background-color: var(--saffron);
+}
+
+.hover\:text-saffron:hover {
+  color: var(--saffron);
+}
+
+.hover\:text-navy:hover {
+  color: var(--navy);
+}
+
+.hero-bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('@assets/flag and soldiers_1755323045336.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.memorial-bg {
+  background-image: url('@assets/amar javan_1755323045336.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.family-bg {
+  background-image: url('@assets/solider family_1755323045337.png');
+  background-size: cover;
+  background-position: center;
+}
